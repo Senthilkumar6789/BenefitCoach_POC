@@ -1,0 +1,759 @@
+{
+  "plan_year": 2025,
+  "client_id": "CLIENT-001",
+  "client_name": "Acme Corporation",
+  "broker": "AptiaOne Benefits",
+  "plans": [
+    {
+      "plan_id": "MED-PPO-GOLD",
+      "plan_type": "PPO",
+      "plan_name": "AptiaOne PPO Gold Plan",
+      "carrier": "BlueCross BlueShield of Texas",
+      "carrier_phone": "1-800-521-2227",
+      "carrier_website": "www.bcbstx.com",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "hsa_eligible": false,
+      "network_name": "Blue Advantage",
+      "summary": "The PPO Gold Plan offers predictable costs with lower deductibles and copays. Ideal for employees who use medical services frequently or prefer the flexibility of seeing any doctor without a referral.",
+      "coverage_tiers": {
+        "employee_only": {
+          "premium_employee": 210.00,
+          "premium_employer": 620.00,
+          "premium_total": 830.00
+        },
+        "employee_spouse": {
+          "premium_employee": 285.50,
+          "premium_employer": 620.00,
+          "premium_total": 905.50
+        },
+        "employee_children": {
+          "premium_employee": 258.00,
+          "premium_employer": 620.00,
+          "premium_total": 878.00
+        },
+        "family": {
+          "premium_employee": 498.75,
+          "premium_employer": 900.00,
+          "premium_total": 1398.75
+        }
+      },
+      "cost_sharing": {
+        "in_network": {
+          "deductible_individual": 1000,
+          "deductible_family": 2000,
+          "out_of_pocket_max_individual": 4000,
+          "out_of_pocket_max_family": 8000,
+          "coinsurance": 0.20,
+          "coinsurance_note": "Plan pays 80% after deductible is met"
+        },
+        "out_of_network": {
+          "deductible_individual": 2000,
+          "deductible_family": 4000,
+          "out_of_pocket_max_individual": 8000,
+          "out_of_pocket_max_family": 16000,
+          "coinsurance": 0.40,
+          "coinsurance_note": "Plan pays 60% after out-of-network deductible is met",
+          "balance_billing_applies": true
+        }
+      },
+      "services": {
+        "preventive_care": {
+          "in_network": "Covered 100%, no cost sharing",
+          "out_of_network": "Not covered"
+        },
+        "primary_care_visit": {
+          "in_network": "$25 copay per visit",
+          "out_of_network": "40% coinsurance after deductible"
+        },
+        "specialist_visit": {
+          "in_network": "$50 copay per visit",
+          "out_of_network": "40% coinsurance after deductible",
+          "referral_required": false
+        },
+        "urgent_care": {
+          "in_network": "$75 copay per visit",
+          "out_of_network": "$75 copay per visit"
+        },
+        "emergency_room": {
+          "in_network": "$300 copay per visit (waived if admitted)",
+          "out_of_network": "$300 copay + 20% coinsurance (waived if admitted)"
+        },
+        "inpatient_hospital": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "outpatient_surgery": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "lab_and_diagnostics": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "imaging": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "mental_health_outpatient": {
+          "in_network": "$25 copay per visit (same as primary care)",
+          "out_of_network": "40% coinsurance after deductible"
+        },
+        "mental_health_inpatient": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "telehealth": {
+          "in_network": "$0 via BCBS app or MDLive; $25 copay for other providers",
+          "out_of_network": "Not covered"
+        },
+        "prescription_drugs": {
+          "pharmacy_network": "Express Scripts",
+          "tier1_generic": {
+            "retail_30_day": "$10",
+            "mail_90_day": "$25"
+          },
+          "tier2_preferred_brand": {
+            "retail_30_day": "$35",
+            "mail_90_day": "$87.50"
+          },
+          "tier3_non_preferred_brand": {
+            "retail_30_day": "$70",
+            "mail_90_day": "$175"
+          },
+          "tier4_specialty": {
+            "retail_30_day": "$100 or 25% coinsurance (whichever is greater)",
+            "mail_90_day": "Not available for specialty drugs"
+          },
+          "deductible_applies": false,
+          "prior_authorization_required": "Tier 3 and Tier 4"
+        },
+        "maternity": {
+          "prenatal_visits": "$25 copay first visit; $0 thereafter (in-network)",
+          "delivery_inpatient": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "physical_therapy": {
+          "in_network": "$50 copay per visit",
+          "out_of_network": "40% coinsurance after deductible",
+          "visit_limit": 60
+        },
+        "chiropractic": {
+          "in_network": "$50 copay per visit",
+          "visit_limit": 20
+        },
+        "home_health_care": {
+          "in_network": "20% coinsurance after deductible",
+          "visit_limit": 60
+        },
+        "durable_medical_equipment": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "hearing_aids": {
+          "in_network": "Not covered",
+          "note": "Ask HR about supplemental hearing coverage"
+        },
+        "infertility": {
+          "diagnostic_services": "Covered per standard medical benefits",
+          "treatment": "Not covered"
+        },
+        "bariatric_surgery": {
+          "in_network": "Covered with prior authorization",
+          "requirements": "BMI 40+ or BMI 35+ with co-morbidity; 6-month physician supervised program"
+        }
+      },
+      "exclusions": [
+        "Cosmetic surgery unless medically necessary",
+        "Experimental or investigational treatments",
+        "Dental care (covered under separate dental plan)",
+        "Vision care (covered under separate vision plan)",
+        "Long-term care",
+        "Non-prescription medications",
+        "Weight loss programs (unless medically prescribed)",
+        "Services not medically necessary"
+      ],
+      "special_features": [
+        "No referral required to see a specialist",
+        "Access to Blue Advantage national network",
+        "Free 24/7 nurse line",
+        "BCBS app with ID card, claims, and provider search",
+        "Second opinion services at no cost",
+        "Case management for complex conditions"
+      ],
+      "eligible_with_hsa": false,
+      "fsa_eligible": true,
+      "notes": "The PPO Gold plan does not pair with an HSA. Employees enrolled in this plan may open a Healthcare FSA for out-of-pocket expenses."
+    },
+    {
+      "plan_id": "MED-HDHP-SILVER",
+      "plan_type": "HDHP",
+      "plan_name": "AptiaOne HDHP Silver Plan",
+      "carrier": "Aetna",
+      "carrier_phone": "1-800-872-3862",
+      "carrier_website": "www.aetna.com",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "hsa_eligible": true,
+      "network_name": "Aetna Choice POS II",
+      "summary": "The HDHP Silver Plan has lower premiums and pairs with a Health Savings Account (HSA), allowing you to save pre-tax dollars for medical expenses. Best suited for employees who are generally healthy and want to save on premium costs while building tax-advantaged savings.",
+      "coverage_tiers": {
+        "employee_only": {
+          "premium_employee": 98.00,
+          "premium_employer": 480.00,
+          "premium_total": 578.00
+        },
+        "employee_spouse": {
+          "premium_employee": 175.00,
+          "premium_employer": 480.00,
+          "premium_total": 655.00
+        },
+        "employee_children": {
+          "premium_employee": 148.00,
+          "premium_employer": 480.00,
+          "premium_total": 628.00
+        },
+        "family": {
+          "premium_employee": 315.00,
+          "premium_employer": 700.00,
+          "premium_total": 1015.00
+        }
+      },
+      "employer_hsa_contribution": {
+        "employee_only": 500,
+        "employee_spouse": 750,
+        "employee_children": 750,
+        "family": 1000,
+        "deposit_schedule": "Lump sum deposited in January",
+        "note": "Employer HSA contribution is prorated if enrolled mid-year"
+      },
+      "cost_sharing": {
+        "in_network": {
+          "deductible_individual": 2800,
+          "deductible_family": 5600,
+          "out_of_pocket_max_individual": 6900,
+          "out_of_pocket_max_family": 13800,
+          "coinsurance": 0.20,
+          "coinsurance_note": "Plan pays 80% after deductible is met. No copays — all non-preventive services apply to deductible first.",
+          "embedded_deductible": false,
+          "note": "For family coverage, the full family deductible must be met before ANY family member's claims are covered at 80%. This is a non-embedded (aggregate) deductible."
+        },
+        "out_of_network": {
+          "deductible_individual": 5600,
+          "deductible_family": 11200,
+          "out_of_pocket_max_individual": 13800,
+          "out_of_pocket_max_family": 27600,
+          "coinsurance": 0.40,
+          "balance_billing_applies": true
+        }
+      },
+      "services": {
+        "preventive_care": {
+          "in_network": "Covered 100%, no cost sharing. Deductible does not apply.",
+          "out_of_network": "Not covered"
+        },
+        "primary_care_visit": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "specialist_visit": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible",
+          "referral_required": false
+        },
+        "urgent_care": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "emergency_room": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "20% coinsurance after deductible (ER treated same as in-network)"
+        },
+        "inpatient_hospital": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "outpatient_surgery": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "lab_and_diagnostics": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "imaging": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "mental_health_outpatient": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "mental_health_inpatient": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "telehealth": {
+          "in_network": "$0 for preventive care; deductible applies for all other telehealth visits",
+          "out_of_network": "Not covered",
+          "note": "CARES Act exemption for telehealth expired; deductible now applies per IRS rules to maintain HSA eligibility"
+        },
+        "prescription_drugs": {
+          "pharmacy_network": "CVS Caremark",
+          "note": "All prescriptions apply to the deductible first (except preventive Rx on approved list)",
+          "tier1_generic": {
+            "retail_30_day": "Deductible first, then $10",
+            "mail_90_day": "Deductible first, then $25"
+          },
+          "tier2_preferred_brand": {
+            "retail_30_day": "Deductible first, then $40",
+            "mail_90_day": "Deductible first, then $100"
+          },
+          "tier3_non_preferred_brand": {
+            "retail_30_day": "Deductible first, then $80",
+            "mail_90_day": "Deductible first, then $200"
+          },
+          "tier4_specialty": {
+            "retail_30_day": "Deductible first, then 25% coinsurance",
+            "mail_90_day": "Not available"
+          },
+          "preventive_rx_list": "IRS-approved preventive medications (e.g., statins, hypertension meds) covered before deductible",
+          "prior_authorization_required": "Tier 3 and Tier 4"
+        },
+        "maternity": {
+          "prenatal_visits": "Preventive prenatal care: 100% covered. Non-preventive: deductible then 20%",
+          "delivery_inpatient": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "physical_therapy": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after deductible",
+          "visit_limit": 60
+        },
+        "chiropractic": {
+          "in_network": "20% coinsurance after deductible",
+          "visit_limit": 20
+        },
+        "home_health_care": {
+          "in_network": "20% coinsurance after deductible",
+          "visit_limit": 60
+        },
+        "durable_medical_equipment": {
+          "in_network": "20% coinsurance after deductible",
+          "out_of_network": "40% coinsurance after out-of-network deductible"
+        },
+        "infertility": {
+          "diagnostic_services": "Covered per standard medical benefits",
+          "treatment": "Not covered"
+        }
+      },
+      "hsa_details": {
+        "2025_irs_contribution_limit_individual": 4150,
+        "2025_irs_contribution_limit_family": 8300,
+        "catch_up_contribution_age_55_plus": 1000,
+        "administrator": "HealthEquity",
+        "administrator_phone": "1-866-346-5800",
+        "administrator_website": "www.healthequity.com",
+        "investment_threshold": 1000,
+        "investment_note": "Balances above $1,000 may be invested in mutual funds. Investment options include index funds, target-date funds, and money market accounts.",
+        "eligible_expenses": [
+          "Deductibles, copays, coinsurance",
+          "Prescription drugs",
+          "Dental care (not covered by dental plan)",
+          "Vision care",
+          "Mental health services",
+          "Chiropractic care",
+          "Acupuncture",
+          "Menstrual care products",
+          "Over-the-counter medications (no Rx required)",
+          "COBRA premiums",
+          "Long-term care insurance premiums (subject to limits)",
+          "Medicare premiums after age 65"
+        ],
+        "ineligible_expenses": [
+          "Health insurance premiums (except COBRA, Medicare after 65)",
+          "Cosmetic procedures",
+          "Gym memberships (unless prescribed)",
+          "Teeth whitening",
+          "Non-prescription vitamins and supplements"
+        ],
+        "tax_advantages": "Contributions are pre-tax (or tax-deductible if made post-tax), grow tax-free, and withdrawals for qualified expenses are tax-free — a triple tax advantage.",
+        "rollover_rule": "HSA funds roll over year to year with no 'use it or lose it' rule. The account belongs to the employee, even after leaving the company."
+      },
+      "exclusions": [
+        "Cosmetic surgery unless medically necessary",
+        "Experimental or investigational treatments",
+        "Dental care (covered under separate dental plan)",
+        "Vision care (covered under separate vision plan)",
+        "Long-term care",
+        "Non-prescription medications (except those on preventive Rx list)",
+        "Services not medically necessary"
+      ],
+      "special_features": [
+        "Lowest premiums available — save on every paycheck",
+        "Employer seeds HSA account ($500-$1,000 depending on tier)",
+        "Triple tax advantage via HSA",
+        "HSA funds are yours to keep — roll over every year",
+        "No referral required to see a specialist",
+        "Access to Aetna Choice POS II national network",
+        "Free 24/7 nurse line",
+        "Aetna Health app with ID card, claims, and cost estimator"
+      ],
+      "notes": "Because this is a High Deductible Health Plan, you pay the full cost of most services until you meet your deductible ($2,800 individual / $5,600 family). This can feel like higher costs early in the year. The HSA is designed to help you set aside money pre-tax to cover those costs. If you are generally healthy and do not have frequent doctor visits or prescriptions, this plan typically results in lower total annual spending than the PPO Gold."
+    },
+    {
+      "plan_id": "DEN-PPO-STANDARD",
+      "plan_type": "Dental PPO",
+      "plan_name": "AptiaOne Dental PPO",
+      "carrier": "Delta Dental of Texas",
+      "carrier_phone": "1-800-521-9310",
+      "carrier_website": "www.deltadentalins.com",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "network_name": "Delta Dental PPO + DeltaCare",
+      "summary": "Comprehensive dental coverage for preventive, basic, and major services. Orthodontia benefits available for children and adults.",
+      "coverage_tiers": {
+        "employee_only": {
+          "premium_employee": 18.50,
+          "premium_employer": 28.00,
+          "premium_total": 46.50
+        },
+        "employee_spouse": {
+          "premium_employee": 42.00,
+          "premium_employer": 28.00,
+          "premium_total": 70.00
+        },
+        "employee_children": {
+          "premium_employee": 38.00,
+          "premium_employer": 28.00,
+          "premium_total": 66.00
+        },
+        "family": {
+          "premium_employee": 68.00,
+          "premium_employer": 28.00,
+          "premium_total": 96.00
+        }
+      },
+      "cost_sharing": {
+        "annual_deductible_individual": 50,
+        "annual_deductible_family": 150,
+        "deductible_applies_to": "Basic and Major services only",
+        "annual_maximum_per_person": 2000,
+        "annual_maximum_note": "Preventive care does not count against the annual maximum"
+      },
+      "services": {
+        "preventive": {
+          "coverage": "100% covered in-network",
+          "deductible_applies": false,
+          "included_services": [
+            "Routine cleanings (2 per year)",
+            "Oral exams (2 per year)",
+            "Bitewing X-rays (1 per year)",
+            "Full-mouth X-rays (1 every 3 years)",
+            "Fluoride treatment (children under 19)",
+            "Sealants (children under 14, permanent molars)"
+          ]
+        },
+        "basic_restorative": {
+          "coverage": "80% after deductible",
+          "deductible_applies": true,
+          "included_services": [
+            "Fillings (amalgam and tooth-colored)",
+            "Simple extractions",
+            "Emergency palliative treatment",
+            "Periodontal maintenance",
+            "Root planning and scaling"
+          ]
+        },
+        "major_restorative": {
+          "coverage": "50% after deductible",
+          "deductible_applies": true,
+          "included_services": [
+            "Crowns and bridges",
+            "Inlays and onlays",
+            "Dentures (complete and partial)",
+            "Surgical extractions",
+            "Root canals",
+            "Periodontal surgery",
+            "Implants (with prior authorization)"
+          ]
+        },
+        "orthodontia": {
+          "coverage": "50%",
+          "deductible_applies": false,
+          "lifetime_maximum": 1500,
+          "age_limit": "No age limit (children and adults covered)",
+          "waiting_period_months": 12,
+          "note": "Orthodontia benefits are separate from the annual maximum"
+        }
+      },
+      "exclusions": [
+        "Cosmetic procedures (teeth whitening, veneers for cosmetic purposes)",
+        "Implants exceeding coverage limits",
+        "Services covered by medical plan",
+        "Lost or stolen dental appliances",
+        "Services rendered by non-licensed providers"
+      ]
+    },
+    {
+      "plan_id": "VIS-STANDARD",
+      "plan_type": "Vision",
+      "plan_name": "AptiaOne Vision Plan",
+      "carrier": "VSP Vision Care",
+      "carrier_phone": "1-800-877-7195",
+      "carrier_website": "www.vsp.com",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "network_name": "VSP Choice Network",
+      "summary": "Vision benefits covering annual eye exams and a generous allowance for frames or contacts.",
+      "coverage_tiers": {
+        "employee_only": {
+          "premium_employee": 7.00,
+          "premium_employer": 8.00,
+          "premium_total": 15.00
+        },
+        "employee_spouse": {
+          "premium_employee": 11.50,
+          "premium_employer": 8.00,
+          "premium_total": 19.50
+        },
+        "employee_children": {
+          "premium_employee": 13.00,
+          "premium_employer": 8.00,
+          "premium_total": 21.00
+        },
+        "family": {
+          "premium_employee": 28.00,
+          "premium_employer": 8.00,
+          "premium_total": 36.00
+        }
+      },
+      "services": {
+        "eye_exam": {
+          "in_network_copay": 10,
+          "out_of_network_reimbursement": 45,
+          "frequency": "Once every 12 months"
+        },
+        "frames": {
+          "in_network_allowance": 200,
+          "in_network_note": "20% off any amount over the allowance at VSP providers",
+          "out_of_network_reimbursement": 70,
+          "frequency": "Once every 24 months"
+        },
+        "lenses": {
+          "single_vision_copay": 25,
+          "bifocal_copay": 25,
+          "trifocal_copay": 25,
+          "progressive_premium_lenses": "$95-$175 depending on brand",
+          "lens_enhancements": {
+            "anti_reflective_coating": "$43-$85",
+            "photochromic": "$75-$100",
+            "scratch_resistant": "$17-$33"
+          },
+          "out_of_network_reimbursement": {
+            "single_vision": 30,
+            "bifocal": 50,
+            "trifocal": 65
+          },
+          "frequency": "Once every 12 months"
+        },
+        "contact_lenses": {
+          "in_network_allowance": 200,
+          "in_network_note": "Applies to contact lens fitting, evaluation, and lenses. If contacts are chosen, the frames benefit does not apply.",
+          "out_of_network_reimbursement": 105,
+          "frequency": "Once every 12 months (in lieu of lenses and frames)",
+          "medically_necessary_contacts": "Covered in full if medically necessary"
+        },
+        "laser_vision_correction": {
+          "discounts_available": true,
+          "note": "VSP members receive 15% off LASIK or PRK at participating providers, or 5% off promotional pricing"
+        }
+      },
+      "exclusions": [
+        "Two pairs of glasses in the same benefit period",
+        "Both contacts and glasses in the same benefit period",
+        "Safety glasses for occupational use",
+        "Replacement of lost or broken frames within benefit period"
+      ]
+    },
+    {
+      "plan_id": "LIFE-BASIC",
+      "plan_type": "Group Term Life Insurance",
+      "plan_name": "AptiaOne Group Life & AD&D",
+      "carrier": "MetLife",
+      "carrier_phone": "1-800-638-5433",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "employer_paid_basic": {
+        "coverage_amount": "1x annual salary",
+        "maximum": 500000,
+        "premium_employer_paid": true,
+        "accidental_death_dismemberment": "Included, equal to life coverage amount"
+      },
+      "employee_supplemental_options": {
+        "increments": "1x to 5x annual salary (in 1x increments)",
+        "maximum_without_evidence_of_insurability": "3x salary up to $500,000 at initial eligibility",
+        "maximum_with_eoi": "5x salary up to $1,000,000",
+        "guaranteed_issue_amount": 300000,
+        "rate_per_1000_by_age": {
+          "under_30": 0.06,
+          "30_34": 0.08,
+          "35_39": 0.11,
+          "40_44": 0.17,
+          "45_49": 0.26,
+          "50_54": 0.40,
+          "55_59": 0.63,
+          "60_64": 0.94,
+          "65_plus": 1.48
+        }
+      },
+      "spouse_dependent_coverage": {
+        "spouse_options": ["$25,000", "$50,000", "$100,000", "$150,000", "$250,000"],
+        "child_coverage": "$10,000 per child (birth to age 26)",
+        "guaranteed_issue_spouse": 50000
+      },
+      "portability": "Coverage may be continued if you leave the company, subject to conditions",
+      "conversion": "Basic and supplemental coverage may be converted to individual policy without medical underwriting"
+    },
+    {
+      "plan_id": "LTD-STANDARD",
+      "plan_type": "Long-Term Disability",
+      "plan_name": "AptiaOne Long-Term Disability",
+      "carrier": "The Hartford",
+      "carrier_phone": "1-888-563-1124",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "employer_paid": true,
+      "benefit_percentage": 0.60,
+      "maximum_monthly_benefit": 8000,
+      "elimination_period_days": 90,
+      "benefit_duration": "To Social Security Normal Retirement Age (or age 65)",
+      "definition_of_disability": {
+        "own_occupation_period_months": 24,
+        "any_occupation_thereafter": true
+      },
+      "offsets": [
+        "Social Security disability benefits",
+        "State disability benefits",
+        "Workers compensation",
+        "Other employer-paid disability income"
+      ],
+      "pre_existing_condition_limitation": {
+        "lookback_period_months": 3,
+        "limitation_period_months": 12
+      },
+      "mental_health_substance_abuse_limit_months": 24,
+      "own_occupation_professions": "Available for select professionals — see HR"
+    },
+    {
+      "plan_id": "STD-STANDARD",
+      "plan_type": "Short-Term Disability",
+      "plan_name": "AptiaOne Short-Term Disability",
+      "carrier": "The Hartford",
+      "carrier_phone": "1-888-563-1124",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "employer_paid": true,
+      "benefit_percentage": 0.60,
+      "maximum_weekly_benefit": 1500,
+      "elimination_period_days": 7,
+      "benefit_duration_weeks": 26,
+      "definition_of_disability": "Unable to perform material duties of own occupation due to illness or injury",
+      "pre_existing_condition_limitation": {
+        "lookback_period_months": 3,
+        "limitation_period_months": 12
+      },
+      "pregnancy_covered": true,
+      "mental_health_covered": true
+    },
+    {
+      "plan_id": "FSA-DEP-CARE",
+      "plan_type": "Dependent Care FSA",
+      "plan_name": "AptiaOne Dependent Care FSA",
+      "administrator": "WageWorks",
+      "administrator_phone": "1-877-924-3967",
+      "plan_year_start": "2025-01-01",
+      "plan_year_end": "2025-12-31",
+      "annual_contribution_limit_single_married_filing_jointly": 5000,
+      "annual_contribution_limit_married_filing_separately": 2500,
+      "eligible_expenses": [
+        "Daycare centers",
+        "In-home babysitters or nannies",
+        "Before and after school care",
+        "Summer day camps",
+        "Elder care for dependent adults",
+        "Preschool tuition (not K-12)"
+      ],
+      "ineligible_expenses": [
+        "Overnight camps",
+        "Kindergarten through 12th grade tuition",
+        "Care for non-dependent adults",
+        "Care provided by your spouse or dependent child under 19"
+      ],
+      "use_it_or_lose_it": true,
+      "run_out_period_months": 3,
+      "grace_period": null,
+      "note": "Dependent Care FSA funds must be used for expenses incurred during the plan year. Any unused funds are forfeited after the 90-day run-out period (March 31 of the following year)."
+    }
+  ],
+  "point_solutions": [
+    {
+      "program_id": "PS-EAP",
+      "name": "Employee Assistance Program (EAP)",
+      "provider": "Lyra Health",
+      "description": "Confidential mental health and wellness support. Free short-term counseling, work-life resources, and digital wellness tools.",
+      "sessions_covered_per_year": 8,
+      "cost_to_employee": "Free",
+      "access": "Call 1-877-LYRA-000 or visit care.lyrahealth.com",
+      "covered_services": [
+        "Short-term counseling (up to 8 sessions/year)",
+        "Financial counseling",
+        "Legal referral services",
+        "Work-life balance coaching",
+        "Digital mental health tools"
+      ]
+    },
+    {
+      "program_id": "PS-CHILDCARE",
+      "name": "Backup Child and Elder Care",
+      "provider": "Bright Horizons",
+      "description": "Emergency backup care for children and adults when regular care arrangements fall through.",
+      "subsidized_days_per_year": 10,
+      "cost_to_employee_per_day": 25,
+      "access": "www.brighthorizons.com/acmecorp or 1-877-BH-CARES",
+      "covered_services": [
+        "In-home backup child care",
+        "In-center backup child care",
+        "In-home backup elder care",
+        "School holiday programs"
+      ]
+    },
+    {
+      "program_id": "PS-WELLNESS",
+      "name": "Wellness Incentive Program",
+      "provider": "Virgin Pulse",
+      "description": "Earn up to $400/year in wellness incentive dollars by completing healthy activities.",
+      "max_annual_incentive": 400,
+      "activities": [
+        "Complete health assessment ($50)",
+        "Biometric screening ($75)",
+        "Steps challenge ($0.10 per 1,000 steps, max $100)",
+        "Preventive care completion ($75)",
+        "Financial wellness module ($50)",
+        "Mental health program completion ($50)"
+      ],
+      "access": "www.virginpulse.com/acmecorp"
+    },
+    {
+      "program_id": "PS-STUDENT-LOANS",
+      "name": "Student Loan Repayment Assistance",
+      "provider": "Gradifi",
+      "description": "Employer contributes toward employee student loan balances.",
+      "employer_contribution_monthly": 100,
+      "employer_contribution_annual": 1200,
+      "lifetime_maximum": 10000,
+      "eligibility": "Full-time employees after 1 year of service",
+      "access": "benefits.gradifi.com/acmecorp"
+    }
+  ]
+}

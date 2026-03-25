@@ -1,0 +1,12 @@
+[
+  {
+    "employee_id": "E1001",
+    "submitted_documents": ["Marriage Certificate", "Child Birth Certificate"],
+    "pending_documents": []
+  },
+  {
+    "employee_id": "E1004",
+    "submitted_documents": ["Marriage Certificate"],
+    "pending_documents": ["Child Birth Certificate"]
+  }
+]

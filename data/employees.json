@@ -1,0 +1,46 @@
+[
+  {
+    "employee_id": "E1001",
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@acme.com",
+    "age": 35,
+    "department": "Engineering",
+    "location": "Chennai",
+    "salary": 1800000,
+    "marital_status": "Married",
+    "hire_date": "2020-06-15"
+  },
+  {
+    "employee_id": "E1002",
+    "name": "Priya Iyer",
+    "email": "priya.iyer@acme.com",
+    "age": 29,
+    "department": "HR",
+    "location": "Bangalore",
+    "salary": 1200000,
+    "marital_status": "Single",
+    "hire_date": "2022-01-10"
+  },
+  {
+    "employee_id": "E1003",
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@acme.com",
+    "age": 42,
+    "department": "Finance",
+    "location": "Mumbai",
+    "salary": 2200000,
+    "marital_status": "Married",
+    "hire_date": "2018-03-22"
+  },
+  {
+    "employee_id": "E1004",
+    "name": "Sneha Reddy",
+    "email": "sneha.reddy@acme.com",
+    "age": 31,
+    "department": "Marketing",
+    "location": "Hyderabad",
+    "salary": 1400000,
+    "marital_status": "Married",
+    "hire_date": "2021-09-01"
+  }
+]

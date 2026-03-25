@@ -1,0 +1,22 @@
+[
+  {
+    "employee_id": "E1001",
+    "dependents": [
+      { "name": "Anita Sharma", "relationship": "Spouse", "age": 33 },
+      { "name": "Riya Sharma", "relationship": "Child", "age": 3 }
+    ]
+  },
+  {
+    "employee_id": "E1003",
+    "dependents": [
+      { "name": "Neha Mehta", "relationship": "Spouse", "age": 39 }
+    ]
+  },
+  {
+    "employee_id": "E1004",
+    "dependents": [
+      { "name": "Kiran Reddy", "relationship": "Spouse", "age": 34 },
+      { "name": "Baby Reddy", "relationship": "Child", "age": 1 }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "employee_id": "E1002",
+    "account_type": "HSA",
+    "balance": 45000,
+    "annual_contribution": 30000,
+    "employer_contribution": 5000
+  },
+  {
+    "employee_id": "E1004",
+    "account_type": "HSA",
+    "balance": 20000,
+    "annual_contribution": 40000,
+    "employer_contribution": 10000
+  },
+  {
+    "employee_id": "E1002",
+    "account_type": "Dependent Care FSA",
+    "balance": 15000,
+    "annual_contribution": 30000
+  }
+]

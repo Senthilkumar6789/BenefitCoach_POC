@@ -1,0 +1,84 @@
+[
+  {
+    "employee_id": "E1001",
+    "plan_year": 2025,
+    "enrollments": [
+      {
+        "plan_id": "MED-PPO-GOLD",
+        "coverage_tier": "family",
+        "status": "active"
+      },
+      {
+        "plan_id": "DEN-PPO-STANDARD",
+        "coverage_tier": "family",
+        "status": "active"
+      },
+      {
+        "plan_id": "VIS-STANDARD",
+        "coverage_tier": "family",
+        "status": "active"
+      },
+      {
+        "plan_id": "LIFE-BASIC",
+        "coverage_multiplier": 2,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "employee_id": "E1002",
+    "plan_year": 2025,
+    "enrollments": [
+      {
+        "plan_id": "MED-HDHP-SILVER",
+        "coverage_tier": "employee_only",
+        "status": "active"
+      },
+      {
+        "plan_id": "DEN-PPO-STANDARD",
+        "coverage_tier": "employee_only",
+        "status": "active"
+      },
+      {
+        "plan_id": "FSA-DEP-CARE",
+        "annual_contribution": 3000,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "employee_id": "E1003",
+    "plan_year": 2025,
+    "enrollments": [
+      {
+        "plan_id": "MED-PPO-GOLD",
+        "coverage_tier": "employee_spouse",
+        "status": "active"
+      },
+      {
+        "plan_id": "LTD-STANDARD",
+        "status": "active"
+      },
+      {
+        "plan_id": "STD-STANDARD",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "employee_id": "E1004",
+    "plan_year": 2025,
+    "enrollments": [
+      {
+        "plan_id": "MED-HDHP-SILVER",
+        "coverage_tier": "family",
+        "status": "active"
+      },
+      {
+        "plan_id": "VIS-STANDARD",
+        "coverage_tier": "family",
+        "status": "active"
+      }
+    ]
+  }
+]

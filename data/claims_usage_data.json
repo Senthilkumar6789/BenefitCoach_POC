@@ -1,0 +1,20 @@
+[
+  {
+    "employee_id": "E1001",
+    "plan_id": "MED-PPO-GOLD",
+    "deductible_used": 500,
+    "out_of_pocket_used": 1200
+  },
+  {
+    "employee_id": "E1002",
+    "plan_id": "MED-HDHP-SILVER",
+    "deductible_used": 1800,
+    "out_of_pocket_used": 2200
+  },
+  {
+    "employee_id": "E1004",
+    "plan_id": "MED-HDHP-SILVER",
+    "deductible_used": 3000,
+    "out_of_pocket_used": 4500
+  }
+]
